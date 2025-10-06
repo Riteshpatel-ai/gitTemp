@@ -1,0 +1,68 @@
+{
+  "started_at": "2025-10-06T10:22:45.378406",
+  "finished_at": "2025-10-06T10:22:45.558186",
+  "results": [
+    {
+      "name": "currency",
+      "ok": true,
+      "status_code": 200,
+      "response": {
+        "timestamp": "2025-10-06T10:22:45.428095",
+        "request_id": "01b3819b-3e17-424c-a8c1-521264dbee5c",
+        "conversion": "100.0 USD = 8875.00 INR",
+        "details": {
+          "from": {
+            "currency": "USD",
+            "amount": 100.0
+          },
+          "to": {
+            "currency": "INR",
+            "amount": 8875.0
+          },
+          "rate": 88.75,
+          "timestamp": "2025-10-06T10:22:45.431862"
+        }
+      }
+    },
+    {
+      "name": "flight",
+      "ok": true,
+      "status_code": 200,
+      "response": {
+        "flight_info": "Flight L2530 (Lufthansa) from Delhi (DEL) to Mumbai (BOM) departs at 16:45 on 2025-10-05 and arrives at 23:48 on 2025-10-05. 1 passenger(s) in Economy class will cost 12981 INR.",
+        "timestamp": "2025-10-06T10:22:45.538113",
+        "request_id": "4c1e6ca0-8c06-4c1c-b32b-5c9fac1335ff",
+        "flight_details": {
+          "flight_id": "9c5ceb3b-ad5b-4e62-ada6-6d969c3143dc",
+          "airline": "Lufthansa",
+          "flight_number": "L2530",
+          "origin": {
+            "code": "DEL",
+            "name": "Delhi",
+            "terminal": "T4"
+          },
+          "destination": {
+            "code": "BOM",
+            "name": "Mumbai",
+            "terminal": "T1"
+          },
+          "schedule": {
+            "departure_date": "2025-10-05",
+            "departure_time": "16:45",
+            "arrival_date": "2025-10-05",
+            "arrival_time": "23:48",
+            "duration": "7h 3m"
+          },
+          "booking": {
+            "class": "Economy",
+            "passengers": 1,
+            "price_per_passenger": 12981,
+            "total_price": 12981,
+            "currency": "INR"
+          },
+          "status": "On Schedule"
+        }
+      }
+    }
+  ]
+}

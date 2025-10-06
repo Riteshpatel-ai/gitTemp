@@ -1,0 +1,22 @@
+{
+  "started_at": "2025-10-06T10:01:51.547815",
+  "finished_at": "2025-10-06T10:01:53.084028",
+  "results": [
+    {
+      "name": "currency",
+      "ok": true,
+      "status_code": 200,
+      "response": {
+        "conversion": "100.0 USD = 8875.4502 INR"
+      }
+    },
+    {
+      "name": "flight",
+      "ok": true,
+      "status_code": 200,
+      "response": {
+        "flight_info": "Flight from Delhi to Bombay is at 6 PM on 2025-10-05"
+      }
+    }
+  ]
+}
